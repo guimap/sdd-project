@@ -1,0 +1,80 @@
+.content-viewer {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  background: white;
+}
+
+.content-viewer.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.empty-state {
+  text-align: center;
+  color: #666;
+  padding: 3rem;
+}
+
+.empty-state h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.empty-state p {
+  font-size: 1.1rem;
+  color: #999;
+}
+
+.file-header {
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid #e0e0e0;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.file-header h2 {
+  font-size: 1.6rem;
+  color: #333;
+  margin: 0 0 0.5rem 0;
+}
+
+.file-path {
+  font-size: 0.85rem;
+  color: #999;
+  font-family: 'Monaco', 'Courier New', monospace;
+  margin: 0;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  color: #999;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .file-header {
+    padding: 1rem;
+  }
+
+  .file-header h2 {
+    font-size: 1.2rem;
+  }
+
+  .empty-state {
+    padding: 1.5rem;
+  }
+
+  .empty-state h2 {
+    font-size: 1.3rem;
+  }
+}

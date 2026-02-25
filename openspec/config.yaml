@@ -1,0 +1,11 @@
+schema: spec-driven
+
+# Project context (optional)
+# This is shown to AI when creating artifacts.
+# Add your tech stack, conventions, style guides, domain knowledge, etc.
+
+context: |
+  Tech stack: Node.js, React 18, Express, TypeScript (optional)
+  We use conventional commits
+  Domain: Spec-driven development framework
+  Language: Portuguese for all documentation

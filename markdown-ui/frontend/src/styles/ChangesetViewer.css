@@ -1,0 +1,17 @@
+.changeset-browser { display: flex; gap: 12px; padding: 8px; }
+.changes-list { width: 260px; border-right: 1px solid #eee; padding-right: 8px; }
+.changes-header { font-weight: 600; margin-bottom: 8px; }
+.changes-list ul { list-style: none; padding: 0; margin: 0; }
+.changes-list li { padding: 8px; border-radius: 6px; cursor: pointer; }
+.changes-list li:hover { background: #f5f5f5; }
+.changes-list li.selected { background: #e8f0ff; }
+.c-title { font-weight: 500; }
+.c-meta { font-size: 12px; color: #666; }
+.changes-detail { flex: 1; padding-left: 12px; }
+.changeset-details h3 { margin: 0 0 6px 0; }
+.changeset-details .summary { color: #444; margin: 6px 0 12px 0; }
+.delta-spec { margin-bottom: 10px; border: 1px solid #eee; padding: 8px; border-radius: 6px; background: #fafafa; }
+.spec-name { font-weight: 600; font-size: 13px; margin-bottom: 6px; }
+.spec-content { max-height: 220px; overflow: auto; background: #fff; padding: 8px; border-radius: 4px; border: 1px solid #f0f0f0; }
+.muted { color: #888; }
+.error { color: #b00020; }

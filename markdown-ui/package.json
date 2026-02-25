@@ -1,0 +1,20 @@
+{
+  "name": "markdown-ui-viewer",
+  "version": "1.0.0",
+  "description": "UI para visualizar arquivos Markdown da estrutura OpenSpec",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix backend && npm install --prefix frontend",
+    "dev": "npm run dev-backend & npm run dev-frontend",
+    "dev-backend": "npm --prefix backend run dev",
+    "dev-frontend": "npm --prefix frontend run dev",
+    "start": "npm --prefix backend start",
+    "build": "npm --prefix frontend run build"
+  },
+  "keywords": [
+    "markdown",
+    "specs",
+    "viewer"
+  ],
+  "author": "",
+  "license": "MIT"
+}
